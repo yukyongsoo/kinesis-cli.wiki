@@ -4,10 +4,7 @@ Documentation is still in the works
 
 ---
 
-how to run
+# how to run
 
 working on it
-
-
----
 
