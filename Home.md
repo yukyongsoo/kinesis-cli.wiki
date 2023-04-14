@@ -8,8 +8,6 @@ Documentation is still in the works
 
 working on it
 
----
-
 # upcoming feature
 
 working on it
