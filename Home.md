@@ -32,4 +32,7 @@ aws_secret_access_key={your access key}
  
 # upcoming feature
 
-working on it
+1. view raw event data
+2. monitor consumer metric
+3. login by profile to selected
+4. stream list search
