@@ -1,6 +1,6 @@
 working on it
 
-# 화면 설명
+# main view
 
 # event view
 
