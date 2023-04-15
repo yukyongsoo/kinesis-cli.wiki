@@ -9,7 +9,7 @@ Welcome to the kinesis-gui wiki!
 
 1. 사용하시는 OS에 따라 하위 경로에 credentials 파일을 생성합니다  
 mac: ~/.aws/credentials  
-window: C:\Users\{USERNAME}\.aws\credentials  
+window: C:\Users\\{USERNAME}\\.aws\credentials  
 
 2. 하기 예제 파일처럼 credentials 파일에 AWS 키를 채워넣습니다. 
 
@@ -30,7 +30,6 @@ aws_secret_access_key={your access key}
 2. 해당 os의 cli에서 ``` java -jar {jar file path} --server.port=xxxx``` 를 통해 실행합니다  
 2.1 이 때 --server.port=xxxx 옵션을 생략하는 경우 기본 포트는 `8080`입니다
  
-
 # upcoming feature
 
 working on it
