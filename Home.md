@@ -29,7 +29,12 @@ aws_secret_access_key={your access key}
 1. 최신 실행 파일인 [kinesis-gui-0.0.1-SNAPSHOT.jar](https://github.com/yukyongsoo/kinesis-cli/releases/download/0.0.1-SNAPSHOT/kinesis-gui-0.0.1-SNAPSHOT.jar) 파일을 다운로드 받습니다. 
 2. 해당 os의 cli에서 ``` java -jar {jar file path} --server.port=xxxx``` 를 통해 실행합니다  
 2.1 이 때 --server.port=xxxx 옵션을 생략하는 경우 기본 포트는 `8080`입니다
- 
+
+### run browser
+
+1. 정상적으로 실행이됬다면 브라우저로 서버를 실행한 포트로 접속합니다 
+2. ex) http://localhost:8080 
+
 # upcoming feature
 
 1. view raw event data
