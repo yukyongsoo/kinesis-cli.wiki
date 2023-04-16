@@ -36,7 +36,13 @@
 
 ![column](https://user-images.githubusercontent.com/6404546/232234978-513c0538-b303-45a9-8678-e92af066ab7a.PNG)
 
-1. 
+1. RecordTime: 키네시스에 실제로 등록된 시간을 의미합니다
+2. Time: 이벤트가 기록하고 있는 생성 시간을 의미합니다
+3. shardId: 이벤트가 기록된 샤드 
+4. Seq: 해당 이벤트의 seq (local unique id) 를 의미합니다
+5. eventType: 이벤트에 기록된 type입니다
+6. source: 어떤 어플리케이션으로부터 생성 되었는지 의미합니다
+7. data: 해당 이벤트 데이터를 `toString()` 으로 표현한 형태입니다
 
 # monitor view
 
