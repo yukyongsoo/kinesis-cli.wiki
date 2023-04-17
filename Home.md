@@ -56,3 +56,4 @@ aws_secret_access_key={your access key}
 2. monitor consumer metric
 3. login by profile to selected
 4. stream list search
+5. support schema less event data
