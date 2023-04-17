@@ -52,8 +52,6 @@ aws_secret_access_key={your access key}
 
 # upcoming feature
 
-1. view raw event data
-2. monitor consumer metric
-3. login by profile to selected
-4. stream list search
-5. support schema less event data
+1. monitor consumer metric
+2. login by profile to selected
+3. support schema less event data
