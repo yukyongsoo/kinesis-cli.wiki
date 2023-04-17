@@ -1,14 +1,19 @@
 # main view
 
-![mainView](https://user-images.githubusercontent.com/6404546/232234947-d5e7b49c-cb6b-4234-91e6-4274bd17c115.PNG)
+![스크린샷 2023-04-17 오후 4 49 54](https://user-images.githubusercontent.com/6404546/232420420-d8d07ab0-9a84-403a-a90e-fd588a69dc38.png)
 
-1. stream list: 현재 권한을 가진 스트림 리스트를 불러옵니다.  
+1. stream list: 가장 왼쪽의 Navigation Bar로써 현재 권한을 가진 스트림 리스트를 불러옵니다.  
 1.1 필요한 권한: kinesis:ListStreams
-2. event view: 이벤트 tailing 화면으로 진입합니다  
+2. event view: 상단 탭을 통해 이벤트 tailing 화면으로 진입합니다  
 2.1 필요한 권한: kinesis:ListShards, kinesis:GetShardIterator, kinesis:GetRecords, kinesis:PutRecord
-3. monitor view: 모니터링 화면으로 진입합니다.  
+3. monitor view: 상단 탭을 통해 모니터링 화면으로 진입합니다.  
 3.1 필요한 권한: cloudwatch:ListMetrics
-4. content view: 선택된 event or monitor view가 보이는 공간입니다.
+
+# stream list
+
+![스크린샷 2023-04-17 오후 4 49 43](https://user-images.githubusercontent.com/6404546/232420511-1b2bd261-f5cd-4e5d-bdf3-e528119f0b20.png)
+
+검색할 스트림을 입력한 후 Enter 키를 통해 해당 단어가 들어간 스트림을 검색할 수 있습니다  
 
 # event view
 
@@ -32,7 +37,7 @@
 
 5. 현재 검색된 내용을 CSV 파일로 다운로드 합니다
 
-## table column  
+## table column description
 
 ![column](https://user-images.githubusercontent.com/6404546/232234978-513c0538-b303-45a9-8678-e92af066ab7a.PNG)
 
@@ -43,6 +48,18 @@
 5. eventType: 이벤트에 기록된 type입니다
 6. source: 어떤 어플리케이션으로부터 생성 되었는지 의미합니다
 7. data: 해당 이벤트 데이터를 `toString()` 으로 표현한 형태입니다
+
+## raw data view
+
+![스크린샷 2023-04-17 오후 4 49 15](https://user-images.githubusercontent.com/6404546/232420710-122bf8e2-d351-4bd2-9e6e-f6a6f4ea5051.png)
+
+검색된 개별 이벤트 중 하나를 클릭하는 경우 등장합니다
+
+1. header(title): 현재 이벤트의 시퀀스 값을 나타냅니다
+2. content: 현재 이벤트의 raw data를 나타냅니다
+3. copy button: 이벤트의 raw data를 클립보드로 복사합니다
+4. cancel button: 현재 창을 닫습니다. 바깥 범위 중 아무곳을 클릭해도 동일한 동작을 합니다
+
 
 ## 컬럼 검색
 
