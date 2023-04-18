@@ -50,8 +50,12 @@ aws_secret_access_key={your access key}
 현재는 이벤트 데이터 특정 형식을 지켜야하기 때문에 콘솔로그에서 에러가 발생하지 않는지 확인해주세요.  
 추후에 기능추가로 schema less를 지원할 예정입니다
 
+5. Json 말고는 현재 이벤트 형식이 지원되는게 있나요?  
+아니요. 현재는 json type만 지원하지만 추후 확장 예정입니다
+
 # upcoming feature
 
 1. monitor consumer metric
 2. login by profile to selected
-3. support schema less event data
+3. support schema less json event data
+4. support avro type event data
