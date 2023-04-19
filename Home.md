@@ -57,5 +57,4 @@ aws_secret_access_key={your access key}
 
 1. monitor consumer metric
 2. login by profile to selected
-3. support schema less json event data
-4. support avro type event data
+3. support avro type event data
