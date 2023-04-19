@@ -1,6 +1,6 @@
 # main view
 
-![스크린샷 2023-04-17 오후 4 49 54](https://user-images.githubusercontent.com/6404546/232420420-d8d07ab0-9a84-403a-a90e-fd588a69dc38.png)
+![home](https://user-images.githubusercontent.com/6404546/233090954-9a7e5e17-9d46-4c83-9238-08526f493df9.PNG)
 
 1. stream list: 가장 왼쪽의 Navigation Bar로써 현재 권한을 가진 스트림 리스트를 불러옵니다.  
 1.1 필요한 권한: kinesis:ListStreams
@@ -8,6 +8,7 @@
 2.1 필요한 권한: kinesis:ListShards, kinesis:GetShardIterator, kinesis:GetRecords, kinesis:PutRecord
 3. monitor view: 상단 탭을 통해 모니터링 화면으로 진입합니다.  
 3.1 필요한 권한: cloudwatch:ListMetrics
+4. content Part: event view, monitor view의 선택에 따라 컨텐츠가 보여지는 영역입니다
 
 # stream list
 
