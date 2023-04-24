@@ -59,5 +59,4 @@ aws_secret_access_key={your access key}
 
 # upcoming feature
 
-2. login by profile to selected
-3. support avro type event data
+1. support avro type event data
