@@ -26,9 +26,13 @@ aws_secret_access_key={your access key}
 
 ### run jar file
 
-1. 최신 실행 파일을 https://github.com/yukyongsoo/kinesis-cli/releases 에서 다운로드 받습니다. 
-2. 해당 os의 cli에서 ```java -jar {jar file path} --server.port=xxxx``` 를 통해 실행합니다  
-2.1 이 때 --server.port=xxxx 옵션을 생략하는 경우 기본 포트는 `8080`입니다
+1. 최신 실행 파일을 https://github.com/yukyongsoo/kinesis-cli/releases 에서 다운로드 받습니다.
+ 
+2. 해당 os의 cli에서 ```java -jar {jar file path} --{options}``` 를 통해 실행합니다  
+
+3. Option Parameter  
+3.1 server port: --server.port=xxxx. 옵션을 생략하는 경우 기본 포트는 `8080`입니다  
+3.2 aws profile: --aws.profile=xxxx. 옵션을 생략하는 경우 기본 프로파일인 `default`로 실행합니다
 
 ### run browser
 
